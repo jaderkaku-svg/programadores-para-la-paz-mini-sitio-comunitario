@@ -1,7 +1,7 @@
 [
     {
       "id": 1,
-      "titulo": "Verifica antes de compartir",
+      "titulo": "Verifica y comprenderantes de compartir",
       "mensaje": "Antes de reenviar información, revisa la fuente, confirma la fecha y evita mensajes alarmistas.",
       "categoria": "prevencion-desinformacion",
       "audiencia": "comunidad general",
@@ -12,7 +12,7 @@
     },
     {
       "id": 2,
-      "titulo": "Participa con respeto",
+      "titulo": "Participa con respeto y responsabilidad",
       "mensaje": "La participación digital fortalece la comunidad cuando usamos lenguaje claro, respetuoso y no estigmatizante.",
       "categoria": "cultura-de-paz",
       "audiencia": "jóvenes participantes",
@@ -23,7 +23,7 @@
     },
     {
       "id": 3,
-      "titulo": "Avisos comunitarios claros",
+      "titulo": "Avisos comunitarios claros y completos",
       "mensaje": "Los avisos deben indicar propósito, fecha, fuente y acción esperada para evitar confusión.",
       "categoria": "convivencia-digital",
       "audiencia": "líderes comunitarios",

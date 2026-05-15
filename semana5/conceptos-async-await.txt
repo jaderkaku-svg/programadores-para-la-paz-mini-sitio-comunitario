@@ -8,35 +8,35 @@ Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta: un pasusa que hace el sistema para procesar y darnos una respuesta a una peticion 
 
 2. ¿Qué significa async?
 
-Respuesta:
+Respuesta: significa que una trarea sera ejecutada de forma independiente
 
 3. ¿Qué significa await?
 
-Respuesta:
+Respuesta: apausa
 
 4. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta: porque las peticiones atraves de internet son asincronicas y toman tiempo indeteterminado en realizarse 
 
 5. ¿Qué diferencia viste entre .then() y async/await?
 
-Respuesta:
+Respuesta: la forma en que se manejan las pormesas
 
 6. ¿Qué hace try en esta práctica?
 
-Respuesta:
+Respuesta: manejar errores
 
 7. ¿Qué hace catch en esta práctica?
 
-Respuesta:
+Respuesta: reportar errores
 
 8. ¿Qué ruta se usa para cargar mensajes?
 
-Respuesta:
+Respuesta: 
 
 9. ¿Qué ruta se usa para cargar calendario editorial?
 

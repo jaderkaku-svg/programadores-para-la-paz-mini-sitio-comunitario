@@ -16,7 +16,7 @@ Respuesta:
 
 ¿Qué parte del proyecto corresponde al backend?
 
-Respuesta:
+Respuesta:o
 
 3. API propia
 
